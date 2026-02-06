@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APESUR Construcciones | Ángel Pérez Suárez</title>
+  <meta name="description" content="APESUR Construcciones Ángel Pérez Suárez. Empresa de construcción y reformas en Canarias con experiencia, seriedad y calidad garantizada." />
+  <style>
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #333; line-height: 1.6; }
+    header { background: #0b2c4a; color: #fff; padding: 20px 40px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+    header img { height: 60px; }
+    nav a { color: #fff; margin-left: 20px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    .hero { background: linear-gradient(rgba(11,44,74,0.85), rgba(11,44,74,0.85)); color: #fff; padding: 90px 40px; text-align: center; }
+    .hero h2 { font-size: 40px; margin-bottom: 20px; }
+    .hero p { font-size: 18px; max-width: 700px; margin: auto; }
+    .btn { display: inline-block; margin-top: 30px; padding: 15px 30px; background: #1e88e5; color: #fff; text-decoration: none; font-weight: bold; border-radius: 5px; }
+    .btn:hover { background: #1565c0; }
+    section { padding: 60px 40px; max-width: 1100px; margin: auto; }
+    section h3 { font-size: 32px; margin-bottom: 20px; color: #0b2c4a; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+    .card { background: #f9fafb; padding: 25px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    .about { background: #f3f4f6; }
+    form { max-width: 600px; }
+    form input, form textarea { width: 100%; padding: 12px; margin-bottom: 15px; border-radius: 5px; border: 1px solid #ccc; }
+    form button { background: #0b2c4a; color: #fff; padding: 12px 25px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer; }
+    form button:hover { background: #081f34; }
+    footer { background: #0b2c4a; color: #fff; text-align: center; padding: 30px 20px; }
+    footer p { margin: 5px 0; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="APESUR Construcciones" />
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#nosotros">Quiénes somos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section class="hero" id="inicio">
+  <h2>Construcción y reformas con garantía profesional</h2>
+  <p>En APESUR Construcciones trabajamos con seriedad, compromiso y acabados de calidad para que tu proyecto sea una inversión segura.</p>
+  <a href="#contacto" class="btn">Solicitar presupuesto</a>
+</section>
+
+<section id="servicios">
+  <h3>Servicios</h3>
+  <div class="services">
+    <div class="card"><h4>Construcción de viviendas</h4><p>Obra nueva cumpliendo normativa y cuidando cada detalle.</p></div>
+    <div class="card"><h4>Reformas integrales</h4><p>Renovación de viviendas y locales comerciales.</p></div>
+    <div class="card"><h4>Rehabilitación y mantenimiento</h4><p>Fachadas, estructuras y mantenimiento general.</p></div>
+    <div class="card"><h4>Obra civil</h4><p>Trabajos técnicos con personal cualificado.</p></div>
+  </div>
+</section>
+
+<section class="about" id="nosotros">
+  <h3>Quiénes somos</h3>
+  <p>APESUR Construcciones, dirigida por Ángel Pérez Suárez, es una empresa comprometida con la calidad, la transparencia y el cumplimiento de plazos. Nuestra prioridad es ofrecer soluciones duraderas y adaptadas a cada cliente.</p>
+</section>
+
+<section id="contacto">
+  <h3>Contacto</h3>
+  <p><strong>Email:</strong> apesurconstrucciones@gmail.com</p>
+  <p><strong>Zona de trabajo:</strong> Canarias</p>
+
+  <form action="mailto:apesurconstrucciones@gmail.com" method="post" enctype="text/plain">
+    <input type="text" name="Nombre" placeholder="Nombre" required />
+    <input type="email" name="Email" placeholder="Correo electrónico" required />
+    <textarea name="Mensaje" rows="5" placeholder="Cuéntanos tu proyecto" required></textarea>
+    <button type="submit">Enviar mensaje</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 APESUR Construcciones · Ángel Pérez Suárez</p>
+  <p>Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
